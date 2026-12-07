@@ -47,4 +47,4 @@ docker compose -p ec0301-kafka exec -T mongo mongosh --quiet invernadero --eval 
 
 La segunda consulta debe devolver cero. Para detener solo los servicios de este proyecto sin borrar las colecciones: `docker compose -p ec0301-kafka stop`.
 
-[Consigna de Moya](https://javivetech.notion.site/Kafka-41d96afad3f680f9ba73fdc75c443722)
+[Instrucciones de la actividad EC.03.01 — Kafka](https://javivetech.notion.site/Kafka-41d96afad3f680f9ba73fdc75c443722)
